@@ -1,10 +1,10 @@
 {
   "a.out.js": 6900,
   "a.out.js.gz": 3432,
-  "a.out.nodebug.wasm": 19151,
-  "a.out.nodebug.wasm.gz": 8832,
-  "total": 26051,
-  "total_gz": 12264,
+  "a.out.nodebug.wasm": 19125,
+  "a.out.nodebug.wasm.gz": 8814,
+  "total": 26025,
+  "total_gz": 12246,
   "sent": [
     "a (memory)",
     "b (exit)",
